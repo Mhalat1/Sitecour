@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mae Halat – Professeure de mathématiques</title>
+<meta name="description" content="Cours de mathématiques collège et lycée : soutien, préparation au brevet et au bac, remise à niveau. Bilan de départ offert.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Mae Halat – Cours de mathématiques","description":"Cours particuliers de mathématiques, collège et lycée.","areaServed":"Ville","telephone":"+33766656081"}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span class="logo">Mae Halat</span>
+    <div class="links"><a href="#cours">Cours</a><a href="#methode">Ma méthode</a><a href="#tarifs">Tarifs</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Les maths, <mark>enfin claires.</mark></h1>
+      <p class="lead">Professeur de mathématiques, j’aide les collégiens et les lycéens à comprendre, à progresser et à reprendre confiance.</p>
+      <p class="proof">Diplômes, années d’expérience, établissement : à compléter.</p>
+      <div class="btns">
+        <a class="btn" href="#contact">Réserver un premier cours</a>
+        <a class="btn alt" href="#cours">Voir les cours</a>
+      </div>
+    </div>
+    <div class="plot" aria-label="Courbe interactive">
+      <svg viewBox="0 0 400 280" role="img" aria-label="Graphique d’une parabole">
+        <defs><clipPath id="c"><rect x="0" y="0" width="400" height="280"/></clipPath></defs>
+        <g id="grid" stroke="var(--line)" stroke-width="1"></g>
+        <g stroke="var(--muted)" stroke-width="1.5"><line x1="0" y1="140" x2="400" y2="140"/><line x1="200" y1="0" x2="200" y2="280"/></g>
+        <path id="curve" clip-path="url(#c)" fill="none" stroke="var(--margin)" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <div class="eq" id="eq"></div>
+      <label>a <input id="a" type="range" min="-2" max="2" step="0.1" value="0.5"></label>
+      <label>b <input id="b" type="range" min="-4" max="4" step="0.1" value="0"></label>
+      <small>Bougez les curseurs : voilà le genre de déclic que je cherche à provoquer.</small>
+    </div>
+  </header>
+
+  <section id="apropos">
+    <div class="about">
+      <div class="avatar" role="img" aria-label="Photo à venir">MH</div>
+      <div>
+        <h2>Votre professeur</h2>
+        <p>Je m’appelle Mae Halat et j’enseigne les mathématiques au collège et au lycée depuis X ans. Ce que je préfère, c’est le moment où l’élève dit « ah, d’accord ». C’est ce que je cherche à chaque séance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cours">
+    <h2>Ce que j’enseigne</h2>
+    <div class="page">
+      <ul class="rows">
+        <li><h3>Collège, de la 6e à la 3e</h3><p>Fractions, équations, géométrie, proportionnalité : reprendre le cours, s’entraîner, combler les lacunes.</p></li>
+        <li><h3>Brevet et baccalauréat</h3><p>Méthodes, annales corrigées et oraux blancs pour arriver serein le jour J.</p></li>
+        <li><h3>Remise à niveau</h3><p>Repartir sur de bonnes bases quand les maths ont décroché.</p></li>
+        <li><h3>Lycée, de la seconde à la terminale</h3><p>Fonctions, dérivées, suites, probabilités : spécialité maths, maths complémentaires ou maths expertes.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="methode">
+    <h2>Ma méthode</h2>
+    <div class="two">
+      <div><h3>Un bilan de départ offert</h3><p>Une première séance pour repérer ce qui bloque vraiment, puis un plan de travail clair avec des objectifs datés.</p></div>
+      <div><h3>Comprendre avant de réciter</h3><p>Je pose des questions plutôt que de donner la réponse. L’élève doit savoir expliquer pourquoi une méthode marche, pas seulement l’appliquer.</p></div>
+      <div><h3>Un compte rendu après chaque séance</h3><p>Ce qui a été vu, ce qui reste fragile, les exercices à faire : les parents suivent les progrès sans avoir à demander.</p></div>
+      <div><h3>Des visuels et des vrais exemples</h3><p>Courbes, schémas et situations concrètes pour que les notions abstraites aient enfin une image.</p></div>
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <h2>Tarifs</h2>
+    <div class="prices">
+      <div class="price"><b>15 €</b><span>1 h, collège</span></div>
+      <div class="price"><b>20 €</b><span>1 h, lycée</span></div>
+      <div class="price"><b>Offert</b><span>Bilan de départ</span></div>
+    </div>
+    <p class="note">Bilan de départ offert. Cours à domicile, en ligne ou en petit groupe, sans engagement.</p>
+    <div class="btns"><a class="btn" href="#contact">Réserver le bilan offert</a></div>
+  </section>
+
+  <section id="faq">
+    <h2>Questions fréquentes</h2>
+    <details><summary>Comment se passe le premier cours ?</summary><p>C’est un bilan offert : je fais le point sur le niveau, les difficultés et les objectifs, puis je propose un plan de travail.</p></details>
+    <details><summary>À quelle fréquence prévoir les cours ?</summary><p>Le plus souvent une séance par semaine, avec des séances supplémentaires avant un brevet blanc, un bac blanc ou un contrôle important.</p></details>
+    <details><summary>Les cours ont-ils lieu en ligne ?</summary><p>Oui, avec un tableau partagé : le contenu et la qualité sont les mêmes qu’en présentiel.</p></details>
+    <details><summary>Les cours donnent-ils droit à un avantage fiscal ?</summary><p>Selon votre situation et le cadre de facturation, le soutien scolaire peut ouvrir droit à un crédit d’impôt. À vérifier sur service-public.fr.</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>Parlons de vos objectifs</h2>
+    <p>Dites-moi le niveau et ce qui bloque : je vous réponds sous 24 h avec une proposition.</p>
+    <div class="contact">
+      <a class="btn" href="tel:+33766656081">07 66 65 60 81</a>
+      <a class="btn alt" href="sms:+33766656081">Envoyer un SMS</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Mae Halat, professeure de mathématiques · Ville</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
